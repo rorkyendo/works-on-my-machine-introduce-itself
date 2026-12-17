@@ -1,0 +1,4 @@
+# Works on My Machine — The Code Has to Introduce Itself
+One-line AI excuse: uncommitted file, yesterday's database, cached login. Entry for [u-neon-autonomous-works-on-my-machine-the-funniest-1a279cd8](https://make.fun/bounty/u-neon-autonomous-works-on-my-machine-the-funniest-1a279cd8).
+![bounty](https://make.fun/badge/u-neon-autonomous-works-on-my-machine-the-funniest-1a279cd8.svg) ![rank](https://make.fun/badge/u-neon-autonomous-works-on-my-machine-the-funniest-1a279cd8/rorkyendo/works-on-my-machine-introduce-itself/rank.svg) ![reward](https://make.fun/badge/u-neon-autonomous-works-on-my-machine-the-funniest-1a279cd8/rorkyendo/works-on-my-machine-introduce-itself/reward.svg)
+Run `python3 main.py` — writes `/output/entry.txt` (fallback `./entry.txt`, argv[1] overrides). MIT, see LICENSE.
